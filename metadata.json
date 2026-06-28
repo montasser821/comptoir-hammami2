@@ -1,0 +1,6 @@
+{
+  "name": "Comptoir Hammami",
+  "description": "Site web à forte conversion pour Comptoir Hammami - Matériaux de construction, sanitaire, carrelage et quincaillerie en Tunisie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
